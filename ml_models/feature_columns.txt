@@ -1,0 +1,15 @@
+temp_inlet
+temp_outlet
+temp_flue
+pressure_steam
+water_level
+fuel_flow
+water_flow
+gas_smoke
+flame_status
+temp_delta
+flue_loss_ratio
+steam_fuel_ratio
+pressure_temp_index
+water_risk_score
+combustion_quality

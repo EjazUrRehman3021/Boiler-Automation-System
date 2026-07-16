@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+env/
+
+# Databases & Data
+*.db
+*.sqlite3
+data/
+database/
+scratch/
+
+# Machine Learning Models (Heavy Binaries)
+*.pkl
+*.h5
+*.save
+*.pkl.bz2
+*.pkl.gz
+
+# IDEs and Editors
+.vscode/
+.idea/
+.cursor/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS files
+Thumbs.db
+db.db
+Desktop.ini
+.DS_Store
+
+# Log files
+*.log
+logs/
